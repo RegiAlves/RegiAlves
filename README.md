@@ -1,16 +1,31 @@
-## Hi there 👋
+👋 Olá, eu sou a Regilene Alves  
 
-<!--
-**RegiAlves/RegiAlves** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Desenvolvedora Flutter** apaixonada por tecnologia e pelo desenvolvimento de aplicativos móveis com interfaces modernas e intuitivas.  
+🚀 Atualmente trabalho na empresa Pro4win Portugal, cuidando da implementação do frontend mobile em Flutter e da integração de novas funcionalidades.  
+🎯 Busco sempre aprimorar minhas habilidades em Dart, Flutter, Firebase e boas práticas de UI/UX.
 
-Here are some ideas to get you started:
+---
+ 🧰 Tecnologias que utilizo
+- Flutter | Dart  
+- Firebase | REST APIs  
+- Git | GitHub  
+- HTML | CSS | JavaScript  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+📱 Projetos em destaque
+| Projeto | Descrição | Tecnologias |
+|----------|------------|-------------|
+| [Lusedi App](#) | Aplicativo mobile para gestão de pedidos. | Flutter, Dart, Firebase |
+| [ApiRest](#) | API para integração de dados com apps mobile. | C#, SQL |
+| [FilMaria](#) | Catálogo de filmes com busca e favoritos. | JavaScript, HTML, CSS |
+
+---
+
+🌐 Onde me encontrar
+- 💼 [LinkedIn](https://linkedin.com/in/regilenealves)  
+- 💻 [GitHub](https://github.com/RegiAlves)  
+- ✉️ E-mail: regilenealvessilvas184@gmail.com
+
+
+✨ _“Aprender e construir são as melhores formas de crescer.”_
